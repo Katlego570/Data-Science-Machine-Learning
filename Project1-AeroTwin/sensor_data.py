@@ -8,3 +8,8 @@ def get_sensor_reading():
 
 if __name__ == "__main__":
     print(get_sensor_reading())
+
+def check_temperature(temp):
+    if temp > 40:
+        return "Warning: High temperature"
+    return "Temperature normal"
