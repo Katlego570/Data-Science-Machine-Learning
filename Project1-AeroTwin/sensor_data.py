@@ -13,3 +13,9 @@ def check_temperature(temp):
     if temp > 40:
         return "Warning: High temperature"
     return "Temperature normal"
+
+    
+def check_pressure(pressure):
+    if pressure < 90:
+        return "Warning: Low pressure"
+    return "Pressure normal"
