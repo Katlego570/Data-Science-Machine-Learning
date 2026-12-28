@@ -13,7 +13,7 @@ A digital twin simulation for aircraft sensor monitoring.
 - `sensor_check.py` - sensor validation
 - `sensor_analysis.py` - analysis of sensor data
 - `alerts.py` - warning system for unsafe readings
-- `pinn_model.py` - PINN model with physics loss
+- `src/pinn_model.py` - PINN model with physics loss
 - `physics_notes.md` - physics theory notes
 
 ## Status
