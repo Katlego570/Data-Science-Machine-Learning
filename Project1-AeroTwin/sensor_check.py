@@ -1,4 +1,4 @@
-# Day 3: AeroTwin sensor check
+#AeroTwin sensor check
 
 sensors = [
     {"engine": "Left", "temperature": 720, "vibration": 0.4},
